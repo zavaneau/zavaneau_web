@@ -11,7 +11,7 @@ Digital and print materials available from zavaneau
 **Books**
 
 
-*Rasquache Simulacrum, Selected Works Volume II* (2024-2026), coming soon...
+*Rasquache Simulacrum, Selected Works Volume II* (2024-2027), coming soon...
 
 
 *Poetry In My Own Time, Selected Works Volume I* (2021-2024), available on [Lulu](https://www.lulu.com/shop/diego-zavala-and-diego-zavala-and-diego-zavala-and-diego-zavala/poetry-in-my-own-time-volume-1/hardcover/product-p6y97p7.html?page=1&pageSize=4)
