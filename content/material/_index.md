@@ -19,8 +19,10 @@ Digital and print materials available from zavaneau
 
 **Publications**
 
+"This Is Why Events Unnerve Me," "Nocture," "La Curandera," coming to the 2026-2027 San Diego Poetry Annual anthology; invited as an honored reading for the SDPA 2027 reading cycle, based in San Diego, CA (awaiting proofs and final publication).
 
-"Serina Guides The Soundbowl Healing at Nicole's House, 2022-2023" (poem), "Surf Wax Apnea Side A" (poem), "Cyprus Hill" (digital collage print), coming to the 2026 Rage Anthology; awaiting proofs and publication.
+
+"Serina Guides The Soundbowl Healing at Nicole's House, 2022-2023" (poem), "Surf Wax Apnea Side A" (poem), "Cyprus Hill" (digital collage print), coming to the 2026 Rage Anthology (awaiting proofs and final publication).
 
 
 ["Cord the Wind,"](http://www.agave-review.com/cord-the-wind.html) ["IN QUETZAL,"](http://www.agave-review.com/in-quetzal.html) Agave Review, Fall 2025 Issue.
@@ -29,4 +31,4 @@ Digital and print materials available from zavaneau
 "Tighter," City Works Press Volume 28, Spring 2025.
 
 
-"100 MPH," SDCCD Honorable Mention Newspaper, Spring 2023.
+"100 MPH," SDCCD Honorable Mention Newspaper, Spring 2022.
